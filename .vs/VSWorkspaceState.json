@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Todo",
+    "\\Todo\\Todo",
+    "\\Todo\\Todo\\Controllers",
+    "\\Todo\\Todo\\Mappers",
+    "\\Todo\\Todo\\Models",
+    "\\Todo\\Todo\\Models\\ModelTodo",
+    "\\Todo\\Todo\\ViewModels",
+    "\\Todo\\Todo\\Views",
+    "\\Todo\\Todo\\Views\\Todo"
+  ],
+  "SelectedNode": "\\Todo\\Todo\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}
